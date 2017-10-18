@@ -8,5 +8,6 @@ For the  lab, we'll be meeting directly at the greenhouse on the main campus (ri
 
 Have a look at the Mr.Money Mustache blog. It's entertaining, full of really useful, money-saving information, and is still actively updated.
 
-[PAP journal 3](link here)
+[PAP journal 3](www.google.com)
+
 [Mr.Money Mustache blog](http://www.mrmoneymustache.com/)
