@@ -13,8 +13,8 @@ The test this week will cover Chapters 4 and 8 along with our native plant lab f
 # Chapter 8 Content
  * [Objectives video](https://youtu.be/mNcCeYvwMzs)
  * [Scope of biodiversity video](https://youtu.be/WC8xzJrHtws)
- * [Benefits of biodiversity video]()
- * [Causes of biodiverity loss video]()
+ * [Benefits of biodiversity video](https://youtu.be/BOKjv5IYMt8)
+ * [Causes of biodiversity loss video](https://youtu.be/QtoP2HMKu5U)
  * [Science and practice of conservation biology video]()
  * [Conservation efforts to preserve species video]()
  * [Conservation efforts above species level video]()
