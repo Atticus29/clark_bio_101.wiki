@@ -12,7 +12,7 @@ The test this week will cover Chapters 4 and 8 along with our native plant lab f
 
 # Chapter 8 Content
  * [Objectives video](https://youtu.be/mNcCeYvwMzs)
- * [Scope of biodiversity video]()
+ * [Scope of biodiversity video](https://youtu.be/WC8xzJrHtws)
  * [Benefits of biodiversity video]()
  * [Causes of biodiverity loss video]()
  * [Science and practice of conservation biology video]()
