@@ -9,3 +9,12 @@ The test this week will cover Chapters 4 and 8 along with our native plant lab f
 * [Pap Journal 5](www.google.com)
 * [Ecotourism pre-lab homework and prompt](https://docs.google.com/document/d/1Y_lEtocswCFyr_GsLhos61fiMrEk2EvsO8EvsTJgIo8/edit?usp=sharing)
 * [Ecotourism worksheet and rubric](https://docs.google.com/document/d/1TbvICeM56r5OFi4TYunZER7ougS6aKALlUmMCk3wLow/edit?usp=sharing)
+
+# Chapter 8 Content
+ * [Objectives video](https://youtu.be/mNcCeYvwMzs)
+ * [Scope of biodiversity video]()
+ * [Benefits of biodiversity video]()
+ * [Causes of biodiverity loss video]()
+ * [Science and practice of conservation biology video]()
+ * [Conservation efforts to preserve species video]()
+ * [Conservation efforts above species level video]()
