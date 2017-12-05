@@ -13,3 +13,4 @@
  * [Week 5](https://github.com/Atticus29/clark_bio_101/wiki/Week-5)
  * [Week 6](https://github.com/Atticus29/clark_bio_101/wiki/Week-6)
  * [Week 7](https://github.com/Atticus29/clark_bio_101/wiki/Week-7)
+ * [Week 11](https://github.com/Atticus29/clark_bio_101/wiki/Week-11)
